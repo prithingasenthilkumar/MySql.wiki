@@ -13,8 +13,8 @@
 # Address VARCHAR(255));    
 ![Screenshot (2)](https://github.com/user-attachments/assets/85f9136a-c472-4da1-838c-077d546b15f1)
 
- # alter table Employee drop Email;
- # ALTER TABLE Employee add HireDate date;
+ # alter table Employees drop Email;
+ # ALTER TABLE Employees add HireDate date;
  # describe Employees;
 ![Screenshot (3)](https://github.com/user-attachments/assets/bb0648fc-50e6-4cc2-a99c-808e9d68c10b)
   
@@ -32,5 +32,29 @@ VALUES ('Deeps',58000.00,'2023-08-16','9095970190911', 'Chinnakovil');
 SELECT * FROM Employees;
 SELECT Name,Address FROM Employees;
 ![Screenshot (5)](https://github.com/user-attachments/assets/d197eebf-3f93-4687-8c23-f1d51cbe478e)
+
+SELECT * FROM Employees
+LIMIT 3;
+describe Employees;
+![Screenshot (2)](https://github.com/user-attachments/assets/3eac1b53-ee52-4305-8cd4-f400987159b6)
+
+SELECT * FROM Employees
+where Name LIKE '%i';
+ describe Employees;
+![Screenshot (3)](https://github.com/user-attachments/assets/71434b7c-0020-4fae-98b9-ee1f85a47bb0)
+SELECT * FROM Employees where Name LIKE 'V%';
+ describe Employees;
+![Screenshot (4)](https://github.com/user-attachments/assets/b32a76dd-739a-48c4-8879-db1eaa5ecba6)
+
+SELECT * FROM Employees
+Where Address IN ('Erode');
+ describe Employees;
+![Screenshot (5)](https://github.com/user-attachments/assets/3dbf11d7-49d0-4588-b1a6-81a2b134eb0e)
+
+ SELECT * FROM Employees
+ Where Address NOT IN ('Erode');
+ describe Employees;
+ 
+![Screenshot (6)](https://github.com/user-attachments/assets/1d5090c9-92cf-4eb1-a691-1fe6ab7612f0)
 
  
