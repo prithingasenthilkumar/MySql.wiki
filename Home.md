@@ -57,4 +57,10 @@ Where Address IN ('Erode');
  
 ![Screenshot (6)](https://github.com/user-attachments/assets/1d5090c9-92cf-4eb1-a691-1fe6ab7612f0)
 
+select distinct Salary from Employees;
+  describe Employees;
+![Screenshot (7)](https://github.com/user-attachments/assets/27394e3e-24a4-45fa-9947-22671a550368)
  
+ select * from Employees order by Name,Salary desc;
+  describe Employees;
+![Screenshot (8)](https://github.com/user-attachments/assets/bf16c82a-8658-4fd8-8e97-472b2a37129c)
